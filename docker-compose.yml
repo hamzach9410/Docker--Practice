@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  js-calculator:
+    build: ./js-calculator
+    ports:
+      - "3000:3000"
+    container_name: js-calculator
+    restart: unless-stopped
+
+  py-calculator:
+    build: ./py-calculator
+    ports:
+      - "5000:5000"
+    container_name: py-calculator
+    restart: unless-stopped

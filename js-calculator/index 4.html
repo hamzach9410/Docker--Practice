@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ADHDS — Replica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* small custom extras */
+      .glass {
+        background: rgba(255, 255, 255, 0.06);
+        backdrop-filter: blur(6px);
+        border-radius: 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .stat-card {
+        min-width: 160px;
+        border-radius: 0.75rem;
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.03),
+          rgba(255, 255, 255, 0.01)
+        );
+        box-shadow: 0 6px 18px rgba(3, 7, 18, 0.45);
+        padding: 18px;
+      }
+      .accent {
+        background: linear-gradient(90deg, #0ea5a4, #0369a1);
+        color: white;
+      }
+    </style>
+  </head>
+  <body
+    class="antialiased text-slate-100 bg-gradient-to-b from-[#021827] via-[#042a3a] to-[#052b3a]"
+  >
+    <!-- HERO -->
+    <header class="relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 pt-20 pb-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div>
+            <span
+              class="inline-block text-xs uppercase tracking-wider bg-white/6 px-3 py-1 rounded-full"
+              >Innovative Health Data</span
+            >
+            <h1 class="mt-6 text-4xl md:text-5xl font-semibold leading-tight">
+              From Strategic Thinking To Immersive Execution
+            </h1>
+            <p class="mt-4 text-slate-200 max-w-xl">
+              Driving resilient data-driven healthcare experiences across Abu
+              Dhabi with cutting-edge technology and trusted operations.
+            </p>
+            <div class="mt-6 flex gap-3">
+              <a
+                class="px-5 py-3 rounded-full accent shadow-lg hover:opacity-95"
+                href="#"
+                >Explore Services</a
+              >
+              <a class="px-5 py-3 rounded-full glass text-slate-200" href="#"
+                >Contact</a
+              >
+            </div>
+          </div>
+
+          <div class="relative">
+            <img
+              src="assets/hero.jpg"
+              alt="hero"
+              class="w-full rounded-2xl shadow-2xl object-cover h-80 md:h-96"
+            />
+            <!-- subtle overlay -->
+            <div
+              class="absolute inset-0 rounded-2xl pointer-events-none"
+              style="
+                background: linear-gradient(
+                  180deg,
+                  transparent,
+                  rgba(2, 6, 23, 0.6)
+                );
+              "
+            ></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Intro panel -->
+    <section class="max-w-5xl mx-auto px-6 -mt-10">
+      <div class="glass p-8 shadow-xl">
+        <h2 class="text-center text-xl font-semibold text-sky-100">
+          Abu Dhabi Health Data Services (ADHDS)
+        </h2>
+        <p class="mt-3 text-slate-200 text-center max-w-3xl mx-auto">
+          ADHDS accelerates secure exchange and interoperability for clinical,
+          administrative and research use-cases — powering insights and safer
+          care across the emirate.
+        </p>
+      </div>
+    </section>
+
+    <!-- Stats / blue band -->
+    <section class="mt-10">
+      <div class="max-w-6xl mx-auto px-6">
+        <div
+          class="bg-gradient-to-r from-[#063046] to-[#033248] rounded-2xl p-8 text-slate-100 shadow-inner"
+        >
+          <h3 class="text-lg font-medium">
+            Empowering Healthcare Innovation Through Collaboration
+          </h3>
+          <div class="mt-6 flex flex-wrap gap-4 justify-between">
+            <div class="stat-card flex-1 min-w-[160px]">
+              <div class="text-xs uppercase">Network Hospitals</div>
+              <div class="mt-2 text-2xl font-semibold">13+</div>
+              <div class="text-sm text-slate-300">
+                Member healthcare providers
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="text-xs uppercase">Care Settings</div>
+              <div class="mt-2 text-2xl font-semibold">90+</div>
+              <div class="text-sm text-slate-300">Sites connected</div>
+            </div>
+            <div class="stat-card">
+              <div class="text-xs uppercase">Clinicians</div>
+              <div class="mt-2 text-2xl font-semibold">3.5+</div>
+              <div class="text-sm text-slate-300">Million records</div>
+            </div>
+            <div class="stat-card">
+              <div class="text-xs uppercase">Users</div>
+              <div class="mt-2 text-2xl font-semibold">3k+</div>
+              <div class="text-sm text-slate-300">Active licenses</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What drives us -->
+    <section class="max-w-6xl mx-auto px-6 mt-10">
+      <h4 class="text-center text-lg text-slate-100 font-semibold">
+        What Drives Us
+      </h4>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <div class="glass p-6">
+          <h5 class="font-semibold">Our Vision</h5>
+          <p class="mt-2 text-slate-200 text-sm">
+            Delivering secure and connected health data for better population
+            outcomes.
+          </p>
+        </div>
+        <div class="glass p-6">
+          <h5 class="font-semibold">Our Mission</h5>
+          <p class="mt-2 text-slate-200 text-sm">
+            Enable safe exchange, governance and analytics for clinicians and
+            researchers.
+          </p>
+        </div>
+        <div class="glass p-6">
+          <h5 class="font-semibold">Our Approach</h5>
+          <p class="mt-2 text-slate-200 text-sm">
+            Standards-first, privacy-by-design and operational excellence.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- image + text section -->
+    <section class="max-w-6xl mx-auto px-6 mt-12">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <img
+          src="assets/building.jpg"
+          alt="building"
+          class="rounded-lg shadow-xl object-cover h-72 w-full"
+        />
+        <div>
+          <h3 class="text-2xl font-semibold">Malaffi HIE</h3>
+          <p class="mt-3 text-slate-200">
+            A centralized health information exchange delivering secure,
+            real-time patient data to authorized providers.
+          </p>
+          <ul class="mt-4 list-disc ml-5 text-slate-300 space-y-1 text-sm">
+            <li>Interoperability across EMRs and labs</li>
+            <li>Real-time clinical decision support</li>
+            <li>Governance, audit & patient privacy</li>
+          </ul>
+          <a class="inline-block mt-4 px-4 py-2 rounded-full accent" href="#"
+            >Know More</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- flow diagram simplified -->
+    <section class="max-w-6xl mx-auto px-6 mt-12">
+      <h4 class="text-center text-lg font-semibold">
+        How We Connect The Healthcare Ecosystem
+      </h4>
+      <div
+        class="mt-8 flex flex-col md:flex-row gap-6 items-center justify-around"
+      >
+        <div class="text-center">
+          <div class="p-4 glass inline-block rounded-full">1</div>
+          <p class="mt-2 text-slate-300 text-sm">Data Sources</p>
+        </div>
+        <div class="hidden md:block w-24 h-px bg-slate-600/40"></div>
+        <div class="text-center">
+          <div class="p-4 glass inline-block rounded-full">2</div>
+          <p class="mt-2 text-slate-300 text-sm">ADHDS Platform</p>
+        </div>
+        <div class="hidden md:block w-24 h-px bg-slate-600/40"></div>
+        <div class="text-center">
+          <div class="p-4 glass inline-block rounded-full">3</div>
+          <p class="mt-2 text-slate-300 text-sm">Healthcare Providers</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / footer -->
+    <footer
+      class="mt-16 bg-gradient-to-b from-[#03262f] to-[#021827] pt-12 pb-8"
+    >
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-6 items-center">
+          <div>
+            <h4 class="text-2xl font-semibold">Let's Sit & Talk</h4>
+            <p class="mt-2 text-slate-300">
+              Reach out to discuss partnerships, integrations and pilots.
+            </p>
+          </div>
+          <form class="flex gap-3">
+            <input
+              class="flex-1 rounded-lg px-4 py-3 bg-white/5 placeholder:text-slate-300"
+              placeholder="Enter your email"
+            />
+            <button class="px-4 py-3 rounded-lg accent">Submit</button>
+          </form>
+        </div>
+
+        <div
+          class="mt-8 text-slate-400 text-sm flex items-center justify-between"
+        >
+          <div>© ADHDS · Abu Dhabi</div>
+          <div class="flex gap-3">
+            <span
+              class="w-8 h-8 rounded-full bg-white/6 inline-flex items-center justify-center"
+              >IG</span
+            >
+            <span
+              class="w-8 h-8 rounded-full bg-white/6 inline-flex items-center justify-center"
+              >TW</span
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
